@@ -13,7 +13,7 @@ public class BowlingPin : MonoBehaviour
             GetComponent<MeshRenderer>().material.color = Color.crimson;
             
             Debug.Log("changed color, before destroying");
-            Destroy(gameObject,2f); //destroy the bowling pin
+            Destroy(gameObject,5f); //destroy the bowling pin
         }
     }
 
