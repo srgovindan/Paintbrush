@@ -1,9 +1,7 @@
 using System;
 using UnityEngine;
 
-
-//when a gameobject enters this trigger
-//we will increase the score 
+//when a gameobject enters this trigger, we will increase the score 
 public class Goal : MonoBehaviour
 {
     private int score;

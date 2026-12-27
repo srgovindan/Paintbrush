@@ -40,6 +40,7 @@ public class PlayerMove : MonoBehaviour
         {
             rb.AddForce(Vector2.up * jumpForce, ForceMode.Impulse);
         }
+        //TODO: what's the problem with the jump action?
 
     }
 }
