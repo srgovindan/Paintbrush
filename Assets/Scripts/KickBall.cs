@@ -17,5 +17,6 @@ public class KickBall : MonoBehaviour
     {
         if (kickAction.WasPressedThisFrame())
             rb.AddForce(Vector2.up * power, ForceMode2D.Impulse);
+        //we didn't have to add an if statement to make left mouse click work
     }
 }
