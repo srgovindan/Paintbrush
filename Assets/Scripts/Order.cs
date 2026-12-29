@@ -6,8 +6,10 @@ public class Order : MonoBehaviour
     void Start()
     {
         transform.position = new Vector3(3f, 0, 0);
+        Debug.Log("I went to the right");
         transform.position = new Vector3(-3f, 0, 0);
-        GetComponent<SpriteRenderer>().color = Color.orange;
+        Debug.Log("I went to the left");
+        GetComponent<SpriteRenderer>().color = Color.orangeRed;
         
         //TODO: make this square green and move it to the top right corner of the screen
     }

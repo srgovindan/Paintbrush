@@ -220,9 +220,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 520000272}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c4f545b4094ad004c9943bf1935b8aee, type: 3}
+  m_Script: {fileID: 11500000, guid: 8a53ea599c417e043af1386c762c7759, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: '::'
+  m_EditorClassIdentifier: Assembly-CSharp::Paint
+  size: 6
+  paint: {r: 0.97168416, g: 0.015686274, b: 1, a: 1}
+  width: 15
+  height: 10.5
 --- !u!1 &864925918
 GameObject:
   m_ObjectHideFlags: 0
